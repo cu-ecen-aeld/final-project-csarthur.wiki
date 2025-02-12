@@ -36,4 +36,4 @@ The CGI application will be hosted in a repository at [https://github.com/csarth
 I, Christopher Arthur, will be developing this project myself.
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule Page](https://github.com/users/csarthur/projects/1/views/1?groupedBy%5BcolumnId%5D=168292617)
