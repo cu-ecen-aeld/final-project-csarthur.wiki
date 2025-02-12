@@ -12,7 +12,7 @@ This project will use buildroot.
 This project will use the Raspberry Pi Zero or Zero W, and I will source the hardware myself.
 
 # Open Source Projects Used
-The only open source project I plan to use is the **lighttpd** web server.
+The only open source project I plan to use is the [lighttpd web server](https://www.lighttpd.net/).
 
 # Previously Discussed Content
 The development of the kernel driver will be based on previously-discussed content.
