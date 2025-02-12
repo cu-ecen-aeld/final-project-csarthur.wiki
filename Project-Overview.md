@@ -1,9 +1,13 @@
 # Overview
 This project will implement a microwave signal generator using a Raspberry Pi Zero (W) and an Analog Devices ADF4351 synthesizer IC.  The Raspberry Pi will interact with the synthesizer via a custom kernel driver using the 4351's 32-bit SPI-like interface and will utilize a web server to provide a minimal GUI for interacting with the synthesizer.  A secondary goal to minimize the boot time of the Raspberry Pi as much as possible so that this project could be integrated into a microwave radio system as a field-programmable local oscillator, a motivating factor for developing this project.
 
-Hardware Diagram
+Hardware Block Diagram
+
+![](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-csarthur/main/hw_diagram.png)
 
 Software Block Diagram
+
+![](https://raw.githubusercontent.com/cu-ecen-aeld/final-project-csarthur/main/sw_diagram.png)
 
 # Target Build System
 This project will use buildroot.
