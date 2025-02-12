@@ -24,11 +24,12 @@ New content not discussed in class will include writing C code to implement a CG
 I do not plan to leverage any content from other coursework or previous semesters from either myself or any others.
 
 # Source Code Organization
-Buildroot repository will be hosted at [TBD]
-ApplicationX code will be hosted in in a repository at [TBD]
+Buildroot repository will be hosted at [https://github.com/cu-ecen-aeld/final-project-csarthur](https://github.com/cu-ecen-aeld/final-project-csarthur).
+The driver will be hosted in in a repository at [https://github.com/csarthur/drv_adf4351](https://github.com/csarthur/drv_adf4351).
+The CGI application will be hosted in a repository at [https://github.com/csarthur/adf4351](https://github.com/csarthur/adf4351).
 
 # Team project members:
-Christopher Arthur - all roles
+I, Christopher Arthur, will be developing this project myself.
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
