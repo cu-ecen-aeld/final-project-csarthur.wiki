@@ -16,7 +16,8 @@ This project will use buildroot.
 This project will use the Raspberry Pi Zero or Zero W, and I will source the hardware myself.
 
 # Open Source Projects Used
-The only open source project I plan to use is the [lighttpd web server](https://www.lighttpd.net/).
+I plan to the [lighttpd web server](https://www.lighttpd.net/).
+I may also refer to David Fannin's [adf4351 Arduino project](https://github.com/dfannin/adf4351) (MIT license) for help implementing the programming algorithm.
 
 # Previously Discussed Content
 The development of the kernel driver will be based on previously-discussed content.
